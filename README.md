@@ -1,2 +1,2 @@
 # app_realse
-apk for zetanime view
+apk for zz view
